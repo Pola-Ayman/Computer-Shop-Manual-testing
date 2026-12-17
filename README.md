@@ -1,20 +1,20 @@
 # Computer-Shop-Manual-testing
-Manual Software Testing portfolio featuring 123 structured Test Cases (Excel) and 10 Jira Bug Reports for a Computer Shop Management &amp; POS System.
+Manual Software Testing portfolio featuring 124 structured Test Cases (Excel) and 14 Jira Bug Reports for a Computer Shop Management &amp; POS System.
 
 # Computer Shop Management & POS System - Manual Testing Portfolio
 
 ## 📌 Project Overview
 This repository presents a complete end-to-end manual software testing portfolio for a **Computer Shop Management & Point of Sale (POS) System**. It includes **123 structured Test Cases** across 6 core functional modules and **10 detailed Bug Reports** exported from Jira, validating business logic, data integrity, input validation, and inventory/sales workflows.
 
-## 🎯 Modules & Test Coverage (123 Test Cases)
-* **Authentication (`Login` — 22 TCs):** Valid/invalid login scenarios, keyboard submission (`Enter`), "Remember shop code" persistence, password masking/copy protection, session handling, and unauthorized access prevention.
+## 🎯 Modules & Test Coverage (124 Test Cases)
+* **Authentication (`Login` — 23 TCs):** Valid/invalid login scenarios, keyboard submission (`Enter`), "Remember shop code" persistence, password masking/copy protection, session handling, and unauthorized access prevention.
 * **Account Security (`Change Password` — 14 TCs):** Password policy enforcement (minimum 6 alphanumeric characters), current vs. new password validation, confirmation matching, and re-login verification.
-* **Catalog Management (`Categories` — 16 TCs):** Adding and updating categories, duplicate name validation, and Active/Inactive status visibility in product forms.
-* **Product Management (`Valid Products` — 26 TCs & `Invalid Products` — 23 TCs):** Auto-generated item codes, product types (*Main device, Installable component, Standalone product*), decimal price/cost precision, stock status badges, price change history logs, and negative/boundary validations.
-* **Sales & Billing (`Sales Invoice` — 22 TCs):** Cash vs. registered customer invoices, multi-item totals, automatic stock deduction, below-cost selling warnings, and multi-method payment tracking (*Cash, InstaPay, Card/Visa, Bank Transfer*, partial & split payments).
+* **Catalog Management (`Categories` — 17 TCs):** Adding and updating categories, duplicate name validation, and Active/Inactive status visibility in product forms.
+* **Product Management (`Valid Products` — 29 TCs & `Invalid Products` — 18 TCs):** Auto-generated item codes, product types (*Main device, Installable component, Standalone product*), decimal price/cost precision, stock status badges, price change history logs, and negative/boundary validations.
+* **Sales & Billing (`Sales Invoice` — 23 TCs):** Cash vs. registered customer invoices, multi-item totals, automatic stock deduction, below-cost selling warnings, and multi-method payment tracking (*Cash, InstaPay, Card/Visa, Bank Transfer*, partial & split payments).
 
-## 🐞 Reported Defects Summary (Jira — 10 Bugs)
-All defects were logged and tracked in Jira under project key **`CSB`** (`CSB-1` to `CSB-10`):
+## 🐞 Reported Defects Summary (Jira — 14 Bugs)
+All defects were logged and tracked in Jira under project key **`CSB`** (`CSB-1` to `CSB-14`):
 
 | Issue Key | Summary | Priority | Status |
 | :--- | :--- | :---: | :---: |
@@ -40,5 +40,5 @@ All defects were logged and tracked in Jira under project key **`CSB`** (`CSB-1`
 * `Evidence/` — Screenshots and screen recordings mapped to each Bug ID (`CSB-1` to `CSB-10`).
 
 ## 📊 Execution & Defect Metrics
-* **Total Test Cases Designed:** 123
-* **Total Defects Reported:** 10 (3 High, 4 Medium, 3 Low)
+* **Total Test Cases Designed:** 124
+* **Total Defects Reported:** 14 (5 High, 6 Medium, 5 Low)
